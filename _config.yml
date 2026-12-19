@@ -13,7 +13,7 @@ url: "https://ruscaheal-cloud.github.io"
 
 # TODO(임시): 실제 값으로 교체
 operator: 루스카                         # 운영자(개인 개발자 이름 또는 팀 이름)
-contact_email: support@example.com       # 공개 문의 이메일
+contact_email: rsuca.heal@gmail.com      # 공개 문의 이메일
 app_store_url: ""                        # 비워 두면 '출시 예정'으로 표시
 play_store_url: ""                       # 비워 두면 '출시 예정'으로 표시
 policy_effective_date: 2026년 11월 19일
